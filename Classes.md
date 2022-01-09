@@ -71,6 +71,15 @@ methods:
 a GFrame class that draws the game element, they could be presented to the user . as shown in the image the graph is represented by the blue nodes and their edges on which the agents (red orbs) are moving on and the Pokémon (yellow and green orbs). there is a count down (minutes : seconds) to the end of the game, the current game level and scores of each individual agent and combined score. the frame is feed information by the Ex2 class and adjust the image accordingly. the frame window is also resizable. the frame utilizes a conversion algorithm to have the graph to always fit inside the frame .
 
 
+<h3>CL_Agent</h3>
+This class define an agent for the game.
+methods:
+  <ul>
+<li></li>
+<li></li>
+
+  </ul>
+
 
 
 
