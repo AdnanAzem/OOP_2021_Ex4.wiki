@@ -7,4 +7,4 @@ In order to run the game you need to do the following steps:
     <li>The game begin! enjoy :smile:</li>
   </ol>
 
-<img src="https://github.com/AdnanAzem/OOP_2021_Ex4/tree/main/Ex4/pics/pok.gif" >
+<img src="https://github.com/AdnanAzem/OOP_2021_Ex4/blob/main/Ex4/pics/pok.gif" >
