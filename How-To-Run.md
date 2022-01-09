@@ -6,5 +6,7 @@ In order to run the game you need to do the following steps:
     <li>After you activate the client/server, open the student_code class and run the program.</li>
     <li>The game begin! enjoy :smile:</li>
   </ol>
+See an explanation how to run the game by clicking this link <a href="https://youtu.be/dIq3KtV3no0">short video</a><br><br>
+
 
 <img src="https://github.com/AdnanAzem/OOP_2021_Ex4/blob/main/Ex4/pics/pok.gif" >
