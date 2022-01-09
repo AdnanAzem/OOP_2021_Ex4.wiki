@@ -1,6 +1,7 @@
 <h3>GeoLocaionAlgo:</h3>
 GeoLocaionAlgo implemants GeoLocaion interface represent an 3D point
 
+<hr>
 <h3>EdgeDataAlgo:</h3>
 EdgeDataAlgo implemants EdgeData interface<br>
   methods:
@@ -15,6 +16,7 @@ EdgeDataAlgo implemants EdgeData interface<br>
     <li>tag</li>
   </ul>
 
+<hr>
 <h3>NodeDataAlgo:</h3>
 NodeDataAlgo implemants NodeData interface represents the set of operations applicable on a node (vertex) in an directional and weighted graph.<br>
 methods:
@@ -30,6 +32,7 @@ methods:
     <li>compareto - compere nodes weight used in Dijkstra method (algorithms)</li>
   </ul>
 
+<hr>
 <h3>DirectedWeightedGraphAlgo:</h3>
 DirectedWeightedGraphAlgo implemants DirectedWeightedGraph interface  <br>
 methods: 
@@ -51,6 +54,7 @@ methods:
 	<li>getMC: returns the Mode Count - for testing changes in the graph.</li>
   </ul>
 
+<hr>
 <h3>DirectedWeightedGraphAlgorithms:</h3>
 DirectedWeightedGraphAlgorithms This interface represents a Directed (positive) Weighted Graph Theory Algorithms.
 methods: 
@@ -67,11 +71,12 @@ methods:
 	<li>load: load a graph to this graph algorithm by JSON format</li>
   </ul>
 
-<h3>GFrame</h3>
+<hr>
+<h3>GFrame:</h3>
 a GFrame class that draws the game element, they could be presented to the user . as shown in the image the graph is represented by the blue nodes and their edges on which the agents (red orbs) are moving on and the Pokémon (yellow and green orbs). there is a count down (minutes : seconds) to the end of the game, the current game level and scores of each individual agent and combined score. the frame is feed information by the Ex2 class and adjust the image accordingly. the frame window is also resizable. the frame utilizes a conversion algorithm to have the graph to always fit inside the frame .
 
-
-<h3>CL_Agent</h3>
+<hr>
+<h3>CL_Agent:</h3>
 This class define an agent for the game.<br>
 fields:
   <ul>
@@ -94,28 +99,30 @@ methods:
     <li>toString</li>
   </ul>
 
-<h3>CL_Pokemon</h3>
+<hr>
+<h3>CL_Pokemon:</h3>
 This class define a Pokémon in the game.<br>
 fields:
-<ul>
-<li>_edge : Represent an edge</li>
-<li>_value : Represent a pokemon value</li>
-<li>_type : Represent a pokemon type</li>
-<li>_pos : Represent a pokemon possition</li>
-<li>min_dist : Represent the minimum ditini</li>
-<li>min_ro</li>
-<li>isClear</li>
-</ul>
+  <ul>
+    <li>_edge : Represent an edge</li>
+    <li>_value : Represent a pokemon value</li>
+    <li>_type : Represent a pokemon type</li>
+    <li>_pos : Represent a pokemon possition</li>
+    <li>min_dist : Represent the minimum ditini</li>
+    <li>min_ro</li>
+    <li>isClear</li>
+  </ul>
 
 methods:
-<ul>
-<li>constructor</li>
-<li>getters </li>
-<li>setters </li>
-<li>toString</li>
-</ul>
+  <ul>
+    <li>constructor</li>
+    <li>getters </li>
+    <li>setters </li>
+    <li>toString</li>
+  </ul>
 
-<h3>Client</h3>
+<hr>
+<h3>Client:</h3>
 The client class is responsible for the connection between the player and the server and give to the user all the information about the stage of the game (type of graph, the information about the agents and Pokémon's, the time of the stage etc..).
 
 This class has provided to us by our professor.
