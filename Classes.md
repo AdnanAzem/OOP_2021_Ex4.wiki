@@ -127,6 +127,17 @@ The client class is responsible for the connection between the player and the se
 
 This class has provided to us by our professor.
 
+<hr>
+<h3>Student Code</h3>
+although its mainly a utility class to launch the game, in the initialization of the game, the class searches where to place the agents far apart and right next to a Pokémon to reduce movement distance.<br>
+methods:
+<ul>
+<li>moveAgants : function to move the agents in the graph</li>
+<li>path : function to find the shortest path from the agent to pokemons</li>
+<li>init : function to start the game</li>
+<li>loadGraph : function to load the graph</li>
+</ul>
+
 
 
 
