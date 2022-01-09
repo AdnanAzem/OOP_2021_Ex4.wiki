@@ -16,7 +16,7 @@ EdgeDataAlgo implemants EdgeData interface<br>
   </ul>
 
 <h3>NodeDataAlgo:</h3>
-NodeDataAlgo implemants NodeData interface represents the set of operations applicable on a node (vertex) in an directional and weighted graph.
+NodeDataAlgo implemants NodeData interface represents the set of operations applicable on a node (vertex) in an directional and weighted graph.<br>
 methods:
   <ul>
     <li>constructor</li>
@@ -31,7 +31,7 @@ methods:
   </ul>
 
 <h3>DirectedWeightedGraphAlgo:</h3>
-DirectedWeightedGraphAlgo implemants DirectedWeightedGraph interface  
+DirectedWeightedGraphAlgo implemants DirectedWeightedGraph interface  <br>
 methods: 
   <ul>
 	<li>constructor</li>
@@ -72,13 +72,54 @@ a GFrame class that draws the game element, they could be presented to the user 
 
 
 <h3>CL_Agent</h3>
-This class define an agent for the game.
+This class define an agent for the game.<br>
+fields:
+  <ul>
+    <li>_id : Represent agent id</li>
+    <li>_pos : Represent agent possition</li>
+    <li>_speed : Represent agent speed</li>
+    <li>_curr_edge : Represent the current edge</li>
+    <li>_curr_node : Represent the current node</li>
+    <li>_gg : Represent a graph</li>
+    <li>_value : Represent agent value</li>
+    <li>_curr_fruit : Represent a pokemon</li>
+  </ul>
 methods:
   <ul>
-<li></li>
-<li></li>
-
+    <li>constructor</li>
+    <li>getters </li>
+    <li>setters </li>
+    <li>update</li>
+    <li>isMoving</li>
+    <li>toString</li>
   </ul>
+
+<h3>CL_Pokemon</h3>
+This class define a Pokémon in the game.<br>
+fields:
+<ul>
+<li>_edge : Represent an edge</li>
+<li>_value : Represent a pokemon value</li>
+<li>_type : Represent a pokemon type</li>
+<li>_pos : Represent a pokemon possition</li>
+<li>min_dist : Represent the minimum ditini</li>
+<li>min_ro</li>
+<li>isClear</li>
+</ul>
+
+methods:
+<ul>
+<li>constructor</li>
+<li>getters </li>
+<li>setters </li>
+<li>toString</li>
+</ul>
+
+<h3>Client</h3>
+The client class is responsible for the connection between the player and the server and give to the user all the information about the stage of the game (type of graph, the information about the agents and Pokémon's, the time of the stage etc..).
+
+This class has provided to us by our professor.
+
 
 
 
